@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Smruti Ranjan Behera | Principal UI Architect</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Inter', sans-serif;
+    background:#0f0f0f;
+    color:white;
+    overflow-x:hidden;
+}
+section {
+    padding:100px 10%;
+    min-height:100vh;
+}
+.hero {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.hero h1 {
+    font-size:70px;
+    font-weight:900;
+    line-height:1.1;
+}
+.highlight {
+    color:#00f5d4;
+}
+.hero p {
+    margin-top:20px;
+    font-size:20px;
+    max-width:700px;
+    color:#ccc;
+}
+.btn {
+    margin-top:30px;
+    padding:15px 30px;
+    background:#00f5d4;
+    color:black;
+    font-weight:600;
+    text-decoration:none;
+    display:inline-block;
+    border-radius:40px;
+}
+.dark {
+    background:#111;
+}
+.projects {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+.card {
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+.card:hover {
+    transform:translateY(-10px);
+    background:#222;
+}
+.card h3 {
+    font-size:24px;
+    margin-bottom:10px;
+}
+.footer {
+    text-align:center;
+    padding:40px;
+    background:#000;
+    font-size:14px;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>
+Building <span class="highlight">AI-Driven</span><br>
+Enterprise Frontend Platforms
+</h1>
+<p>
+Principal UI Architect with 15+ years of experience delivering scalable enterprise-grade digital platforms.
+Expert in React, TypeScript, Micro-Frontends, Design Systems, and AI-enabled UI Architecture.
+</p>
+<a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section class="dark">
+<h2 style="font-size:50px;margin-bottom:40px;">About Me</h2>
+<p style="font-size:20px;max-width:900px;line-height:1.6;color:#ccc;">
+I lead global front-end engineering teams building AI-powered digital ecosystems across EMEA & North America.
+Architected enterprise solutions for Eli Lilly, KPMG, JP Morgan, Fiserv, Bosch and more.
+Focused on scalable UI systems, accessibility (WCAG AA/AAA), performance, and product innovation.
+</p>
+</section>
+
+<section id="projects">
+<h2 style="font-size:50px;margin-bottom:60px;">Enterprise Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Lilly Mounjaro Platform</h3>
+<p>Led 20+ engineers delivering enterprise React + Next.js platform across global markets.</p>
+</div>
+
+<div class="card">
+<h3>BidGPT – AI B2B Platform</h3>
+<p>Defined AI-driven front-end architecture integrating Azure Gen-AI & scalable design systems.</p>
+</div>
+
+<div class="card">
+<h3>Ondot Payment Gateway</h3>
+<p>Architected modular React PWA used across 5+ digital banking products.</p>
+</div>
+
+<div class="card">
+<h3>JP Morgan Banking SPA</h3>
+<p>Built scalable React + GraphQL architecture from scratch for enterprise banking.</p>
+</div>
+
+</div>
+</section>
+
+<section class="dark">
+<h2 style="font-size:50px;margin-bottom:40px;">Core Expertise</h2>
+<ul style="font-size:20px;line-height:2;color:#ccc;">
+<li>✔ Scalable UI Architecture</li>
+<li>✔ Micro-Frontends</li>
+<li>✔ AI Integration (GenAI, Prompt Engineering)</li>
+<li>✔ Design Systems & Atomic Design</li>
+<li>✔ React, Next.js, TypeScript</li>
+<li>✔ Accessibility (WCAG AA/AAA)</li>
+<li>✔ CI/CD, Azure DevOps, NX, Turborepo</li>
+</ul>
+</section>
+
+<section>
+<h2 style="font-size:50px;margin-bottom:30px;">Let’s Build Something Big</h2>
+<p style="font-size:20px;color:#ccc;">
+📍 Bengaluru, India <br>
+📧 ranjanbehera26@gmail.com <br>
+📞 +91 8861056101
+</p>
+<a href="Smruti_Ranjan_Behera_Resume.pdf" class="btn">Download Resume</a>
+</section>
+
+<div class="footer">
+© 2026 Smruti Ranjan Behera — Principal UI Architect
+</div>
+
+<script>
+window.addEventListener('scroll', function() {
+    document.querySelectorAll('.card').forEach((el)=>{
+        const rect = el.getBoundingClientRect();
+        if(rect.top < window.innerHeight - 100){
+            el.style.opacity = 1;
+        }
+    });
+});
+</script>
+
+</body>
+</html>
